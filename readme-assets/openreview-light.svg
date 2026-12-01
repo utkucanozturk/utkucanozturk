@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 157 32" width="157" height="32" role="img" aria-label="openreview">
+<title>openreview</title>
+<rect x="0.5" y="0.5" width="156" height="31" rx="6" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="156" height="31" rx="6" fill="#bc4c00" fill-opacity=".08" stroke="#bc4c00" stroke-opacity=".6"/>
+<rect x="11" y="8" width="16" height="16" rx="3" fill="#bc4c00"/><text x="19" y="20" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, &apos;DejaVu Sans&apos;, sans-serif" font-size="8" font-weight="700" fill="#ffffff" text-anchor="middle">OR</text>
+<text x="34" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#59636e" text-anchor="start">--</text>
+<text x="50.8" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#bc4c00" text-anchor="start">openreview</text>
+</svg>
