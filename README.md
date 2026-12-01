@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="readme-assets/header-dark.svg" />
-    <img src="readme-assets/header-light.svg" width="100%" alt="Utku Can Öztürk. Geospatial AI, connectivity and open source. AI Researcher / Data Scientist at UNICEF Giga, Barcelona. Profile drawn as a terminal trace: focus, domain, stack, open source, training and path. Result: pass." />
+    <img src="readme-assets/header-light.svg" width="100%" alt="Utku Can. Network map of Europe and the Mediterranean with a fiber-style route joining the cities on his path in order: Izmir, Ankara, Istanbul, Coimbra, Munich, Berlin and Barcelona, where he is now. A map legend lists Geospatial AI, Connectivity and Open Source, AI Researcher / Data Scientist at UNICEF Digital Inclusion and Giga, and layers for focus, domain, stack, open source work and training." />
   </picture>
 </p>
 
