@@ -1,26 +1,47 @@
-
-## :computer:&nbsp;Languages
-<p align='left'>
-<a href="#"><img height='40' src="https://img.icons8.com/dusk/64/000000/python.png"/></a>&nbsp;&nbsp;
-<a href="#"><img height='40' src="https://img.icons8.com/ultraviolet/40/000000/xbox-r.png"/></a>&nbsp;&nbsp;
-<a href="#"><img height='40' src="https://img.icons8.com/color/48/000000/sql.png"/></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-assets/header-dark.svg" />
+    <img src="readme-assets/header-light.svg" width="100%" alt="Utku Can Öztürk. Geospatial AI, connectivity and open source. AI Researcher / Data Scientist at UNICEF Giga, Barcelona. Profile drawn as a terminal trace: focus, domain, stack, open source, training and path. Result: pass." />
+  </picture>
 </p>
-<br>
-  
-## :book:&nbsp;Academic Background
- 
-  - Statistical Reasoning and Inference
-  - Knowledge Discovery and Data Mining
-  - Linear, Integer and Stochastics Modeling; Operations Research
-  - Predictive Modeling
-  - Big Data Management and Analytics
-  - Human Computation and Analytics
-  - Multivariate Statistics
-  - Advanced Statistical Modeling
-  - Deep Learning
-<br>                  
 
-## 💬&nbsp;Let's connect!
-<p align='left'>
-<a href="https://www.linkedin.com/in/utkucanozturk/" target="_blank"><img height="40" src="https://img.icons8.com/doodle/48/000000/linkedin.png"></a>
+<p align="center">
+  <a href="https://utkucanozturk.github.io/utkucanozturk/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-assets/website-dark.svg" />
+    <img src="readme-assets/website-light.svg" height="32" alt="Website" />
+  </picture></a>
+  <a href="https://linkedin.com/in/utkucanozturk"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-assets/linkedin-dark.svg" />
+    <img src="readme-assets/linkedin-light.svg" height="32" alt="LinkedIn" />
+  </picture></a>
+  <a href="https://openreview.net/profile?id=~Utku_Can_Ozturk1"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-assets/openreview-dark.svg" />
+    <img src="readme-assets/openreview-light.svg" height="32" alt="OpenReview" />
+  </picture></a>
+  <a href="https://github.com/utkucanozturk"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-assets/github-dark.svg" />
+    <img src="readme-assets/github-light.svg" height="32" alt="GitHub" />
+  </picture></a>
 </p>
+
+## What I'm doing
+
+- **[GigaSpatial](https://github.com/unicef/giga-spatial)**: lead developer of an open-source Python library for fetching and processing geospatial data (population, buildings, roads, elevation, connectivity) onto grids, boundaries and points of interest. `pip install giga-spatial` · [docs](https://unicef.github.io/giga-spatial/) · 35+ releases · ~26.9k PyPI downloads ([pepy.tech](https://pepy.tech/projects/giga-spatial))
+- **GigaMeter Research**: turning internet quality telemetry from 147k schools in 43 countries into location truth for school facilities.
+- **Network planning**: `ConnectionPlanner` in GigaSpatial plans fiber routes along real roads with a rooted Steiner tree. On a Rwanda benchmark (1,000 schools, 20 roots) it plans 4,037 km of cable versus 5,802 km for nearest-root paths.
+- **Line-of-sight analysis**: school to tower visibility with Fresnel zone checks and ITU-R P.453 atmospheric refractivity, built on SRTM elevation.
+
+## Publications
+
+- Tingzon, I., **Ozturk, U. C.**, Dotu, I. (2025). *Large-Scale School Mapping Using Weakly Supervised Deep Learning for Universal School Connectivity.* AAAI 2025, AI for Social Impact track. [doi:10.1609/aaai.v39i27.35067](https://doi.org/10.1609/aaai.v39i27.35067)
+- Beck, Cook, Hager, **Öztürk**, Perlman, Townsend (2022). *Offline-Bevölkerung im Umfeld von Schulen mithilfe von Machine Learning prognostizieren.* In *Neue Dimensionen in Data Science*, VDE Verlag.
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkucanozturk/utkucanozturk/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/utkucanozturk/utkucanozturk/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/utkucanozturk/utkucanozturk/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<!-- [optional, Utku to choose] One-line principle, e.g. "Open data and open tools, so every school can be found and connected." Uncomment or delete. -->

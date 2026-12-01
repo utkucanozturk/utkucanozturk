@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 32" width="140" height="32" role="img" aria-label="linkedin">
+<title>linkedin</title>
+<rect x="0.5" y="0.5" width="139" height="31" rx="6" fill="#0d1117"/>
+<rect x="0.5" y="0.5" width="139" height="31" rx="6" fill="#4c8dff" fill-opacity=".08" stroke="#4c8dff" stroke-opacity=".6"/>
+<rect x="11" y="8" width="16" height="16" rx="3" fill="#4c8dff"/><text x="19" y="20" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, &apos;DejaVu Sans&apos;, sans-serif" font-size="10.5" font-weight="700" fill="#0d1117" text-anchor="middle">in</text>
+<text x="34" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#8b949e" text-anchor="start">--</text>
+<text x="50.8" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#4c8dff" text-anchor="start">linkedin</text>
+</svg>
