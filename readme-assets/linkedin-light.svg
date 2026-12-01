@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 32" width="140" height="32" role="img" aria-label="linkedin">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 32" width="134" height="32" role="img" aria-label="linkedin">
 <title>linkedin</title>
-<rect x="0.5" y="0.5" width="139" height="31" rx="6" fill="#ffffff"/>
-<rect x="0.5" y="0.5" width="139" height="31" rx="6" fill="#0a66c2" fill-opacity=".08" stroke="#0a66c2" stroke-opacity=".6"/>
-<rect x="11" y="8" width="16" height="16" rx="3" fill="#0a66c2"/><text x="19" y="20" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, &apos;DejaVu Sans&apos;, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">in</text>
-<text x="34" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#59636e" text-anchor="start">--</text>
-<text x="50.8" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#0a66c2" text-anchor="start">linkedin</text>
+<rect x="0.5" y="0.5" width="133" height="31" rx="16" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="133" height="31" rx="16" fill="#0a66c2" fill-opacity=".08" stroke="#0a66c2" stroke-opacity=".6"/>
+<rect x="12" y="8" width="16" height="16" rx="3" fill="#0a66c2"/><text x="20.0" y="20.0" font-family="-apple-system, BlinkMacSystemFont, &apos;Segoe UI&apos;, Helvetica, Arial, &apos;DejaVu Sans&apos;, sans-serif" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">in</text>
+<text x="35.0" y="21.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#59636e" text-anchor="start">--</text>
+<text x="51.8" y="21.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, &apos;Liberation Mono&apos;, &apos;DejaVu Sans Mono&apos;, monospace" font-size="14" font-weight="500" fill="#0a66c2" text-anchor="start">linkedin</text>
 </svg>
