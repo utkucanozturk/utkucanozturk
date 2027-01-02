@@ -26,10 +26,10 @@
 
 ## What I'm doing
 
-- **[GigaSpatial](https://github.com/unicef/giga-spatial)**: lead developer of an open-source Python library for fetching and processing geospatial data (population, buildings, roads, elevation, connectivity) onto grids, boundaries and points of interest. `pip install giga-spatial` · [docs](https://unicef.github.io/giga-spatial/) · 35+ releases · ~26.9k PyPI downloads ([pepy.tech](https://pepy.tech/projects/giga-spatial))
+- **[GigaSpatial](https://github.com/unicef/giga-spatial)**: lead developer of an open-source Python library that fetches and processes geospatial data (population, buildings, roads, elevation, land cover, connectivity) onto grids, boundaries and points of interest, with road network analysis and terrain and radio link modelling built in. `pip install giga-spatial` · [docs](https://unicef.github.io/giga-spatial/)
 - **GigaMeter Research**: turning internet quality telemetry from 147k schools in 43 countries into location truth for school facilities.
 - **Network planning**: `ConnectionPlanner` in GigaSpatial plans fiber routes along real roads with a rooted Steiner tree. On a Rwanda benchmark (1,000 schools, 20 roots) it plans 4,037 km of cable versus 5,802 km for nearest-root paths.
-- **Line-of-sight analysis**: school to tower visibility with Fresnel zone checks and ITU-R P.453 atmospheric refractivity, built on SRTM elevation.
+- **Line-of-sight and RF links**: terrain viewsheds and point-to-point radio link budgets on SRTM elevation, with Fresnel zone checks, diffraction, rain and atmospheric losses, and ITU-R P.1812-8 propagation with optional land cover clutter, checked against ITU's P.1812 validation data.
 
 ## Publications
 
